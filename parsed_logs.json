@@ -1,0 +1,17 @@
+[
+  {
+    "time": "2026-03-16 12:01:00",
+    "level": "INFO",
+    "message": "Started server"
+  },
+  {
+    "time": "2026-03-16 12:05:00",
+    "level": "ERROR",
+    "message": "Something broke"
+  },
+  {
+    "time": "2026-03-16 12:06:00",
+    "level": "WARN",
+    "message": "Slow response"
+  }
+]
